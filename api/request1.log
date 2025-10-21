@@ -1,0 +1,110 @@
+Request URL
+https://rumble.com/service.php?name=user.password_forgot
+Request Method
+POST
+Status Code
+200 OK
+Remote Address
+162.159.142.19:443
+Referrer Policy
+strict-origin-when-cross-origin
+access-control-allow-credentials
+true
+access-control-allow-origin
+https://auth.rumble.com
+access-control-max-age
+600
+alt-svc
+h3=":443"; ma=86400
+cache-control
+no-cache,no-store
+cf-cache-status
+DYNAMIC
+cf-ray
+992154601ffcfe8a-SIN
+content-encoding
+gzip
+content-type
+application/json; charset=utf-8
+date
+Tue, 21 Oct 2025 14:08:54 GMT
+expires
+Thu, 01 Jan 1970 00:00:01 GMT
+priority
+u=1,i
+server
+cloudflare
+server-timing
+cfExtPri
+strict-transport-security
+max-age=31536000; includeSubDomains; preload
+vary
+Accept-Encoding
+vary
+origin
+x-content-type-options
+nosniff
+x-frame-options
+SAMEORIGIN
+:authority
+rumble.com
+:method
+POST
+:path
+/service.php?name=user.password_forgot
+:scheme
+https
+accept
+*/*
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+en-US,en;q=0.9,vi;q=0.8
+content-length
+154
+content-type
+multipart/form-data; boundary=----WebKitFormBoundaryQnvVtSxFaA2Dn5l5
+cookie
+a_s=MbwzOety39BxFFUvvyets; ui_t=s; _ga=GA1.1.173654791.1757083351; __ssid=6125d48b9cb930538f2480d7def4138; _gcl_au=1.1.532920766.1757084447; RNSC=27.64.68.14; __cf_bm=pegoFcslrs9730IuVORgA6Os6yuQ.NBDq9sVG7kUqvs-1761055684-1.0.1.1-s8jw2u53L1k9HZSVQfR_wzV6tp.TjcWagvirRoSOESdRw5_OOdmHj9YMzIcLRSBjIeRXqvknsNCuCql_91sVqiu5QZGLg98d7ZRBF2l_wKU; cf_clearance=d4kFlq.Fq37HwL3FfdzebAipc8ue27hWFDWpmLcGTTg-1761055687-1.2.1.1-BU4Sx_zc9i2bGnfToMszBSOMCjmM93ypbQKyu9uecSuYbV3.uZmUj_swR0Gv0btYVpKeMFi.V3XTjMk00Eu6N_qPi_wqqiFrvqHm7R873IiC5xppH_wiIZnVSrQnaFd25Q0IPci9MqXnrbX_zopNXykLvRGPzUq.GqANaLzCeMH3cMLf4akbr1RFuoZODlRW8zK1GJWBS3ar0LFMrRPaNz1EFUhE4qObhM6O7DGTcGw; PHPSESSID=ohvl4vb737hppqjq3ccslbkb8upp58lk; _ga_PRRJGSG9MK=GS2.1.s1761055692$o15$g1$t1761055710$j42$l0$h0
+origin
+https://auth.rumble.com
+priority
+u=1, i
+referer
+https://auth.rumble.com/
+sec-ch-ua
+"Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+empty
+sec-fetch-mode
+cors
+sec-fetch-site
+same-site
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+
+
+Payload:
+Query string parameters:
+name=user.password_forgot
+
+Form data:
+------WebKitFormBoundaryQnvVtSxFaA2Dn5l5
+Content-Disposition: form-data; name="email"
+
+subprao2@gmail.com
+------WebKitFormBoundaryQnvVtSxFaA2Dn5l5--
+
+
+Response:
+{
+    "data": {
+        "success": true,
+        "message": "Follow the instructions to reset your password."
+    },
+    "html": "<section class=\"user-overlay\">\n\t<p>Please check your email \"subprao2@gmail.com\" and follow the instructions to reset your password.</p>\n\t<p id=\"success-message\" class=\"login-overlay-text\"></p>\n\t<form target=\"f_login\">\n\t\t<button class=\"close-button round-button bg-grey\">Close</button>\n\t</form>\n</section>"
+}

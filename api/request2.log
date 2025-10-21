@@ -1,0 +1,105 @@
+Request URL
+https://rumble.com/account/services?a=lostpw&uid=280323152&k=4mwaq81ws69esels
+Request Method
+POST
+Status Code
+200 OK
+Remote Address
+172.66.2.15:443
+Referrer Policy
+strict-origin-when-cross-origin
+alt-svc
+h3=":443"; ma=86400
+cache-control
+no-cache,no-store
+cf-cache-status
+DYNAMIC
+cf-ray
+99218b219bdafd31-SIN
+content-encoding
+gzip
+content-type
+text/html;charset=utf-8
+date
+Tue, 21 Oct 2025 14:46:16 GMT
+expires
+Thu, 01 Jan 1970 00:00:01 GMT
+priority
+u=0,i
+server
+cloudflare
+server-timing
+cfExtPri
+strict-transport-security
+max-age=31536000; includeSubDomains; preload
+vary
+Accept-Encoding
+x-content-type-options
+nosniff
+x-frame-options
+SAMEORIGIN
+:authority
+rumble.com
+:method
+POST
+:path
+/account/services?a=lostpw&uid=280323152&k=4mwaq81ws69esels
+:scheme
+https
+accept
+text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+en-US,en;q=0.9,vi;q=0.8
+cache-control
+max-age=0
+content-length
+89
+content-type
+application/x-www-form-urlencoded
+cookie
+a_s=MbwzOety39BxFFUvvyets; ui_t=s; _ga=GA1.1.173654791.1757083351; __ssid=6125d48b9cb930538f2480d7def4138; _gcl_au=1.1.532920766.1757084447; RNSC=27.64.68.14; PHPSESSID=ohvl4vb737hppqjq3ccslbkb8upp58lk; __cf_bm=MdccrWy_QqGvZEIxK3zCZAEcIkPfvKcgFT.59mdaIs4-1761057927-1.0.1.1-dlBrhGFfm358Umknt1wjouEQTtztl0VXqdpqio06Xw081EKwC1qCfqddfL3RWujqQuO.4zZmWH7fsHQPelTBsiWPJmR4jXlljmJSdfrX9dY; cf_clearance=DLN1q0NXzufiuiPlLGhmq9b8pHcV8JITkSBn5RN3EJo-1761057930-1.2.1.1-TxmkZxFgMvT5Z3f.vZ8EaGaYYv4VC8YUTRJspNRAKZBBIsk61bxKuGVyHjQjocqTS1AwRUkl08ghJaKSbcbQRzeG7Hzd0ScTdBbjppMl0cb7CkwG_dzdekT1u1LjLOn_9fcdBah55zxyJwhQkberPf0duiPvCxM3rtUTopKWeCRjadzGjl3.fIdzoS6JtqNHhEPvsOtZO1FhbMtfnGOj2QKq_w0ddlbqUD6BctXGN.k; _ga_PRRJGSG9MK=GS2.1.s1761057928$o16$g1$t1761057957$j31$l0$h0
+origin
+https://rumble.com
+priority
+u=0, i
+referer
+https://rumble.com/account/services?a=lostpw&uid=280323152&k=4mwaq81ws69esels
+sec-ch-ua
+"Google Chrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+sec-ch-ua-arch
+"x86"
+sec-ch-ua-bitness
+"64"
+sec-ch-ua-full-version
+"141.0.7390.108"
+sec-ch-ua-full-version-list
+"Google Chrome";v="141.0.7390.108", "Not?A_Brand";v="8.0.0.0", "Chromium";v="141.0.7390.108"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-model
+""
+sec-ch-ua-platform
+"Windows"
+sec-ch-ua-platform-version
+"10.0.0"
+sec-fetch-dest
+document
+sec-fetch-mode
+navigate
+sec-fetch-site
+same-origin
+sec-fetch-user
+?1
+upgrade-insecure-requests
+1
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+
+payload:
+Query string parameters:
+a=lostpw&uid=280323152&k=4mwaq81ws69esels
+
+Form data:
+new_password=Admin%40123%21%40%23&confirm_new_password=Admin%40123%21%40%23&update=Update
